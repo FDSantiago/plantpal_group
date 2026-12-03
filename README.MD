@@ -1,1 +1,3 @@
-App - Plants Monitor 
+# PlantPal
+an app to monitor your plants
+thats it
